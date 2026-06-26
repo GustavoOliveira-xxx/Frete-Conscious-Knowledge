@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Frete</title>
+
+    <link rel="stylesheet" href="chinafrete.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="chinafrete.js"></script>
+</head>
+<body>
+    <div class="container">
+        <img src="Logo CK - Oficial.png" alt="Logo CK" class="logo">
+
+        <h1>Simulador de Frete Inteligente</h1>
+        <p class="subtitulo"><strong>Autoria de:</strong><br>Gustavo Oliveira dos Santos</p>
+
+        <div class="form-box">
+            <input type="number" id="totalcompra" placeholder="Valor da compra">
+            <input type="number" id="distancia" placeholder="Distância em km">
+
+            <label for="clientePremium">É cliente premium?</label>
+            <select id="clientePremium">
+                <option value="nao" id="nao">Não</option>
+                <option value="sim" id="sim">Sim</option>
+            </select>
+
+            <button onclick="calcularFrete()">Calcular</button>
+        </div>
+
+        <p id="resultado"></p>
+    </div>
+</body>
+</html>
